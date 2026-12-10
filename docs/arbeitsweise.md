@@ -8,10 +8,12 @@ Wir sind zu viert: Arlind Bekjiri, Dion Lecaj, Ali Olayan und Fabian Camenisch. 
 
 Jede Aufgabe ist ein GitHub-Issue mit einer verantwortlichen Person und einem Label für den kritischen Umsetzungspunkt (K1, K2, K3 aus risiken.md). Wer ein Issue übernimmt, schreibt es sich zu. Der Stand steht immer im Issue-Board, nicht in Chats.
 
-- Dion Lecaj: Datenbank und Änderungsschutz (K1), Deployment, CI und Pre-Commit-Hook (K3).
-- Arlind Bekjiri: Rundungsregel, MWST-Testfälle (K1) und Berechnung von Soll-Bestand und Differenz mit Tests (K2).
-- Offen: Oberfläche für Verkauf, Zahleneingabe und Differenz mit Grund und Bemerkung (K2). Wir verteilen sie in der nächsten Team-Runde.
-- Fabian Camenisch: CSV-Export und Fantasiedaten (K3), Spike zum Banana-Format, Anfrage an einen Treuhänder.
+- Dion Lecaj: Datenbank und Änderungsschutz mit Test (K1), Deployment und Schnittstelle (API) zwischen Oberfläche und Backend (K3).
+- Arlind Bekjiri: Rundungsregel, MWST-Testfälle (K1), Berechnung von Soll-Bestand und Differenz mit Tests (K2) und CI (K3).
+- Ali Olayan: Oberfläche für Verkauf, Zahleneingabe und Differenz mit Grund und Bemerkung (K2).
+- Fabian Camenisch: CSV-Export und Fantasiedaten (K3), Pre-Commit-Hook (K3), Spike zum Banana-Format, Anfrage an einen Treuhänder.
+
+Diese Verteilung ist ein Vorschlag von Dion. Wir bestätigen oder ändern sie in der nächsten Team-Runde.
 
 Jede Person schreibt in diesem Projekt echten Code und hat am Ende mindestens einen eigenen Commit mit Inhalt. Das Backend liegt nicht nur bei einer Person: Wer etwas aus einem fremden Bereich braucht, baut es zusammen mit der verantwortlichen Person.
 
