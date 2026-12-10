@@ -41,7 +41,7 @@ Wahrscheinlichkeit und Auswirkung sind mit tief, mittel oder hoch bewertet. Die 
 | 8 | Der Export passt nicht zu bexio, Banana oder Abacus. Wir haben deren Importformate noch nicht geprüft. | hoch | mittel | Nur ein Format bauen, zuerst eine einfache CSV-Datei. Das Format von Banana zu Beginn von Aufgabe 12 in einem kurzen Spike prüfen. Die anderen Formate stehen im Fazit als nächster Schritt. |
 | 9 | Wir behaupten mehr, als wir belegen können. «Hält einer Steuerprüfung stand» ist eine fachliche und rechtliche Aussage, und niemand im Team ist Treuhänder. | hoch | mittel | Der PoC beweist nur die Technik: Einträge sind nicht still änderbar. Wir sagen nicht, dass das Kassenbuch gesetzeskonform ist. Die Frage beantwortet ein Treuhänder, den wir im Gespräch anfragen. |
 | 10 | Die Anbindung der Zahlungsanbieter (TWINT, Karte) ist nicht machbar. Dafür braucht es ein Konto, einen Vertrag und einen Testzugang, und niemand im Team hat das bisher aufgesetzt. | hoch | tief | Im PoC ausgeklammert. Die Zahlungsart wird nur als Auswahl gespeichert (bar, Karte, TWINT), es fliesst kein Geld. Das Risiko bleibt im Fazit sichtbar. |
-| 11 | Nur Personen bis 27 Jahre getestet – ältere Nutzer kommen evtl. schlechter mit der Bedienung zurecht | mittel | hoch | Zusätzlichen Test mit älteren Personen (z. B. 40+) durchführen |
+| 11 | Nur Personen bis 27 Jahre getestet, ältere Nutzer kommen evtl. schlechter mit der Bedienung zurecht | mittel | hoch | Zusätzlichen Test mit älteren Personen (z. B. 40+) durchführen |
 | 12 | Hinweis «Löschen geht nicht» wird von Nutzern übersehen | mittel | hoch | Hinweis auffälliger gestalten (Farbe, Grösse oder Pop-up) |
 
 ## 3 Priorisierung
