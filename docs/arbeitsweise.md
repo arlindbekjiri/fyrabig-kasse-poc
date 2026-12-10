@@ -27,17 +27,17 @@ Jede Person schreibt in diesem Projekt echten Code und hat am Ende mindestens ei
 
 ## 3 KI-Einsatz und Review
 
-Risiken, Annahmen und Entscheide sammeln wir zuerst im Team ohne KI. Danach stellen wir der KI gezielte Gegenfragen.
+Risiken und Entscheide sammeln wir zuerst im Team, danach stellen wir einer KI gezielte Gegenfragen. Beim Programmieren darf eine KI Code, Tests und Texte vorschlagen.
 
-Beim Programmieren darf die KI Code, Tests und Texte vorschlagen. Committet wird nur, was die Person selbst gelesen hat und erklären kann. Im Repo liegt eine AGENTS.md mit unseren Regeln für KI-Werkzeuge, zum Beispiel: Beträge in Rappen, Kassenbucheinträge werden nie geändert oder gelöscht, nur Fantasiedaten.
+Committet wird nur, was die Person selbst gelesen hat und erklären kann. Im Repo liegt eine Datei AGENTS.md mit unseren Regeln für KI-Werkzeuge, zum Beispiel: Beträge in Rappen, Kassenbucheinträge werden nie geändert oder gelöscht, nur Fantasiedaten.
 
-Beim Review stellt die prüfende Person im Pull Request mindestens eine Verständnisfrage zum Code, zum Beispiel wo ein Betrag gerundet wird. Die Autorin oder der Autor antwortet ohne KI. Kann sie oder er es nicht erklären, wird der Pull Request nicht gemergt.
+Beim Review stellt die prüfende Person im Pull Request mindestens eine Verständnisfrage zum Code, zum Beispiel wo ein Betrag gerundet wird. Kann die Autorin oder der Autor sie nicht beantworten, wird der Pull Request nicht gemergt.
 
-Einmal pro Woche erklärt eine Person dem Team ein Stück Code aus dem Projekt, ohne Internet und ohne KI. So üben wir den 1:1 Check.
+Einmal pro Woche erklärt eine Person dem Team ein Stück Code aus dem Projekt, ohne Hilfsmittel. So üben wir den 1:1 Check.
 
 ## 4 Guardrails
 
-Die AGENTS.md ist nur eine Bitte an die KI und prüft nichts. Verhindert wird fehlerhafter Code auf main durch diese Prüfungen, die wir in Aufgabe 12 einrichten:
+Die AGENTS.md ist nur eine Bitte und prüft nichts. Verhindert wird fehlerhafter Code auf main durch diese Prüfungen, die wir in Aufgabe 12 einrichten:
 
 - Geschützter main: Änderungen nur per Pull Request, mindestens eine Freigabe einer anderen Person, kein Force-Push. Einrichten kann das nur der Repo-Besitzer, darum macht es Arlind.
 - CI mit GitHub Actions bei jedem Push und jedem Pull Request: Linter und alle Tests. Ein Pull Request mit roter CI kann nicht gemergt werden.
