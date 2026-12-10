@@ -9,7 +9,7 @@ Wir sind zu viert: Arlind Bekjiri, Dion Lecaj, Ali Olayan und Fabian Camenisch. 
 Jede Aufgabe ist ein GitHub-Issue mit einer verantwortlichen Person und einem Label für den kritischen Umsetzungspunkt (K1, K2, K3 aus risiken.md). Wer ein Issue übernimmt, schreibt es sich zu. Der Stand steht immer im Issue-Board, nicht in Chats.
 
 - Dion Lecaj: Datenbank und Änderungsschutz mit Test (K1), Deployment und Schnittstelle (API) zwischen Oberfläche und Backend (K3).
-- Arlind Bekjiri: Rundungsregel, MWST-Testfälle (K1), Berechnung von Soll-Bestand und Differenz mit Tests (K2) und CI (K3).
+- Arlind Bekjiri: Rundungsregel, MWST-Testfälle (K1), Berechnung von Soll-Bestand und Differenz mit Tests (K2), CI (K3) und geschützter main (Repo-Besitzer).
 - Ali Olayan: Oberfläche für Verkauf, Zahleneingabe und Differenz mit Grund und Bemerkung (K2).
 - Fabian Camenisch: CSV-Export und Fantasiedaten (K3), Pre-Commit-Hook (K3), Spike zum Banana-Format, Anfrage an einen Treuhänder.
 
@@ -39,7 +39,7 @@ Einmal pro Woche erklärt eine Person dem Team ein Stück Code aus dem Projekt, 
 
 Die AGENTS.md ist nur eine Bitte an die KI und prüft nichts. Verhindert wird fehlerhafter Code auf main durch diese Prüfungen, die wir in Aufgabe 12 einrichten:
 
-- Geschützter main: Änderungen nur per Pull Request, mindestens eine Freigabe einer anderen Person, kein Force-Push.
+- Geschützter main: Änderungen nur per Pull Request, mindestens eine Freigabe einer anderen Person, kein Force-Push. Einrichten kann das nur der Repo-Besitzer, darum macht es Arlind.
 - CI mit GitHub Actions bei jedem Push und jedem Pull Request: Linter und alle Tests. Ein Pull Request mit roter CI kann nicht gemergt werden.
 - Pre-Commit-Hook auf jedem Rechner: Linter und schnelle Tests laufen vor dem Commit, bei einem Fehler wird der Commit abgelehnt.
 - Der Test für den Änderungsschutz (K1) ist Teil der CI. Er versucht, einen Kassenbucheintrag zu ändern und zu löschen, und muss scheitern.
